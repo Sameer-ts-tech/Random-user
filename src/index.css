@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at center, 
+    #ff7e5f 0%, 
+    #feb47b 40%, 
+    #86a8e7 70%, 
+    #091e3a 100%)
+}
